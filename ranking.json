@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:56:32.264951+00:00",
+  "generated_at": "2026-12-12T16:22:07.295398+00:00",
   "window_anchor": "2025-10-20",
   "window_end": "2026-12-12",
   "method": {
@@ -27,172 +27,170 @@
     "southeast",
     "west_coast",
     "texas_youth",
-    "chesapeake",
-    "valentines",
-    "orange_bowl"
+    "chesapeake"
   ],
-  "total_ranked": 312,
+  "total_ranked": 336,
   "publish_top_n": 50,
   "rankings": [
     {
       "rank": 1,
-      "name": "Samuel Gerin",
-      "club": "coral reef yacht club",
-      "ranking_score": 159.23,
+      "name": "Tucker Johnson",
+      "club": "hampton yacht club",
+      "ranking_score": 165.33,
       "events_counted": 4,
-      "key": "samuel gerin|coral reef yacht club"
+      "key": "tucker johnson|hampton yacht club"
     },
     {
       "rank": 2,
-      "name": "Aislyn Flynn",
-      "club": "Performance Sailing Institute",
-      "ranking_score": 152.65,
-      "events_counted": 5,
-      "key": "aislyn flynn|"
-    },
-    {
-      "rank": 3,
-      "name": "Alexander Freyre",
-      "club": "key biscayne yacht club",
-      "ranking_score": 152.6,
-      "events_counted": 5,
-      "key": "alexander freyre|key biscayne yacht club"
-    },
-    {
-      "rank": 4,
-      "name": "Brooks Pardi",
-      "club": "riverside yacht club",
-      "ranking_score": 150.49,
-      "events_counted": 3,
-      "key": "brooks pardi|riverside yacht club"
-    },
-    {
-      "rank": 5,
-      "name": "Ryan Breck",
-      "club": "riverside yacht club",
-      "ranking_score": 148.5,
-      "events_counted": 4,
-      "key": "ryan breck|riverside yacht club"
-    },
-    {
-      "rank": 6,
-      "name": "Connor Cylke",
-      "club": "lauderdale yacht club",
-      "ranking_score": 143.96,
-      "events_counted": 4,
-      "key": "connor cylke|lauderdale yacht club"
-    },
-    {
-      "rank": 7,
       "name": "Jaiden Strickon",
       "club": "Performance Sailing Institute",
-      "ranking_score": 142.21,
+      "ranking_score": 164.27,
       "events_counted": 3,
       "key": "jaiden strickon|"
     },
     {
-      "rank": 8,
-      "name": "Tucker Gowens",
-      "club": "st petersburg yacht club",
-      "ranking_score": 142.01,
-      "events_counted": 6,
-      "key": "tucker gowens|st petersburg yacht club"
+      "rank": 3,
+      "name": "Alexander Freyre",
+      "club": "coral reef yacht club",
+      "ranking_score": 163.61,
+      "events_counted": 3,
+      "key": "alexander freyre|coral reef yacht club"
     },
     {
-      "rank": 9,
-      "name": "Cc Alamgir",
+      "rank": 4,
+      "name": "Aislyn Flynn",
+      "club": "Performance Sailing Institute",
+      "ranking_score": 160.71,
+      "events_counted": 3,
+      "key": "aislyn flynn|"
+    },
+    {
+      "rank": 5,
+      "name": "Connor Cylke",
+      "club": "lauderdale yacht club",
+      "ranking_score": 155.45,
+      "events_counted": 3,
+      "key": "connor cylke|lauderdale yacht club"
+    },
+    {
+      "rank": 6,
+      "name": "Brooks Pardi",
+      "club": "riverside yacht club",
+      "ranking_score": 151.12,
+      "events_counted": 3,
+      "key": "brooks pardi|riverside yacht club"
+    },
+    {
+      "rank": 7,
+      "name": "Mason Lim",
+      "club": "dryc",
+      "ranking_score": 147.69,
+      "events_counted": 5,
+      "key": "mason lim|dryc"
+    },
+    {
+      "rank": 8,
+      "name": "CC Alamgir",
       "club": "bellport bay yacht club",
       "ranking_score": 140.84,
       "events_counted": 5,
       "key": "cc alamgir|bellport bay yacht club"
     },
     {
-      "rank": 10,
-      "name": "Caitlyn Flynn",
-      "club": "carolina yacht club sc",
-      "ranking_score": 137.74,
-      "events_counted": 5,
-      "key": "caitlyn flynn|carolina yacht club sc"
-    },
-    {
-      "rank": 11,
+      "rank": 9,
       "name": "Storm Husky Kim",
       "club": "Best Coast Sailing",
-      "ranking_score": 134.92,
+      "ranking_score": 140.44,
       "events_counted": 3,
       "key": "storm husky kim|"
     },
     {
-      "rank": 12,
+      "rank": 10,
+      "name": "Ryan Breck",
+      "club": "riverside yacht club",
+      "ranking_score": 139.53,
+      "events_counted": 3,
+      "key": "ryan breck|riverside yacht club"
+    },
+    {
+      "rank": 11,
       "name": "Ivan Riano Jr",
       "club": "coral reef yacht club",
-      "ranking_score": 132.6,
-      "events_counted": 6,
+      "ranking_score": 137.58,
+      "events_counted": 4,
       "key": "ivan riano jr|coral reef yacht club"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "name": "Maxime McCulloch",
       "club": "lakewood yacht club",
       "ranking_score": 129.9,
-      "events_counted": 5,
+      "events_counted": 4,
       "key": "maxime mcculloch|lakewood yacht club"
     },
     {
+      "rank": 13,
+      "name": "Quillin Moran",
+      "club": "annapolis yacht club",
+      "ranking_score": 128.71,
+      "events_counted": 7,
+      "key": "quillin moran|annapolis yacht club"
+    },
+    {
       "rank": 14,
-      "name": "Tucker Johnson",
-      "club": "hampton yacht club",
-      "ranking_score": 128.47,
-      "events_counted": 3,
-      "key": "tucker johnson|hampton yacht club"
+      "name": "Sterling Sawyer",
+      "club": "lakewood yacht club",
+      "ranking_score": 128.49,
+      "events_counted": 4,
+      "key": "sterling sawyer|lakewood yacht club"
     },
     {
       "rank": 15,
-      "name": "Christian Freyre",
-      "club": "key biscayne yacht club",
-      "ranking_score": 126.69,
-      "events_counted": 5,
-      "key": "christian freyre|key biscayne yacht club"
+      "name": "Samuel Gerin",
+      "club": "coral reef yacht club",
+      "ranking_score": 125.26,
+      "events_counted": 2,
+      "key": "samuel gerin|coral reef yacht club"
     },
     {
       "rank": 16,
-      "name": "Alec Voss Del Vecchio",
-      "club": "coral reef yacht club",
-      "ranking_score": 125.98,
-      "events_counted": 6,
-      "key": "alec voss del vecchio|coral reef yacht club"
+      "name": "Thomas Weidner",
+      "club": "st petersburg yacht club",
+      "ranking_score": 125.03,
+      "events_counted": 3,
+      "key": "thomas weidner|st petersburg yacht club"
     },
     {
       "rank": 17,
-      "name": "Mason Lim",
-      "club": "dryc",
-      "ranking_score": 125.69,
-      "events_counted": 6,
-      "key": "mason lim|dryc"
+      "name": "Theodore  Hutler IV",
+      "club": "",
+      "ranking_score": 122.67,
+      "events_counted": 5,
+      "key": "theodore hutler iv|"
     },
     {
       "rank": 18,
-      "name": "Marshall Rodriguez",
-      "club": "fwbc",
-      "ranking_score": 122.46,
-      "events_counted": 6,
-      "key": "marshall rodriguez|fwbc"
+      "name": "Ryan Lee",
+      "club": "Coach Pulio Sailing",
+      "ranking_score": 122.33,
+      "events_counted": 4,
+      "key": "ryan lee|"
     },
     {
       "rank": 19,
-      "name": "Jonah Watson",
-      "club": "",
-      "ranking_score": 121.5,
+      "name": "Drayke Glass",
+      "club": "shrewsbury sailing and yacht club",
+      "ranking_score": 119.64,
       "events_counted": 6,
-      "key": "jonah watson|"
+      "key": "drayke glass|shrewsbury sailing and yacht club"
     },
     {
       "rank": 20,
-      "name": "Quillin Moran",
-      "club": "annapolis yacht club",
-      "ranking_score": 120.78,
-      "events_counted": 8,
-      "key": "quillin moran|annapolis yacht club"
+      "name": "Giorgio Piovesana",
+      "club": "pensacola yacht club",
+      "ranking_score": 118.32,
+      "events_counted": 3,
+      "key": "giorgio piovesana|pensacola yacht club"
     },
     {
       "rank": 21,
@@ -204,190 +202,118 @@
     },
     {
       "rank": 22,
-      "name": "Olympia McCulloch",
-      "club": "lakewood yacht club",
-      "ranking_score": 112.51,
-      "events_counted": 5,
-      "key": "olympia mcculloch|lakewood yacht club"
+      "name": "Frances Smith",
+      "club": "bhyc",
+      "ranking_score": 112.67,
+      "events_counted": 6,
+      "key": "frances smith|bhyc"
     },
     {
       "rank": 23,
-      "name": "Thomas Weidner",
-      "club": "st petersburg yacht club",
-      "ranking_score": 111.54,
-      "events_counted": 3,
-      "key": "thomas weidner|st petersburg yacht club"
+      "name": "Bennett Hirsch",
+      "club": "",
+      "ranking_score": 111.38,
+      "events_counted": 4,
+      "key": "bennett hirsch|"
     },
     {
       "rank": 24,
-      "name": "Ryan Lee",
-      "club": "Coach Pulio Sailing",
-      "ranking_score": 111.48,
-      "events_counted": 4,
-      "key": "ryan lee|"
+      "name": "George Wyatt Tyson",
+      "club": "annapolis yacht club",
+      "ranking_score": 110.57,
+      "events_counted": 6,
+      "key": "george wyatt tyson|annapolis yacht club"
     },
     {
       "rank": 25,
-      "name": "Charles Wesley Hoffman",
-      "club": "pensacola yacht club",
-      "ranking_score": 110.99,
-      "events_counted": 3,
-      "key": "charles wesley hoffman|pensacola yacht club"
-    },
-    {
-      "rank": 26,
-      "name": "Sterling Sawyer",
-      "club": "lakewood yacht club",
-      "ranking_score": 109.19,
-      "events_counted": 6,
-      "key": "sterling sawyer|lakewood yacht club"
-    },
-    {
-      "rank": 27,
-      "name": "Thomas Alexopoulos",
-      "club": "ryc",
-      "ranking_score": 108.83,
-      "events_counted": 2,
-      "key": "thomas alexopoulos|ryc"
-    },
-    {
-      "rank": 28,
-      "name": "Robinson Fox",
-      "club": "falmouth yacht club",
-      "ranking_score": 108.29,
-      "events_counted": 4,
-      "key": "robinson fox|falmouth yacht club"
-    },
-    {
-      "rank": 29,
-      "name": "Charlie Long",
-      "club": "",
-      "ranking_score": 107.17,
-      "events_counted": 5,
-      "key": "charlie long|"
-    },
-    {
-      "rank": 30,
-      "name": "Marius Garbayo Ante",
-      "club": "lauderdale yacht club",
-      "ranking_score": 106.93,
-      "events_counted": 5,
-      "key": "marius garbayo ante|lauderdale yacht club"
-    },
-    {
-      "rank": 31,
-      "name": "Theodore  Hutler IV",
-      "club": "",
-      "ranking_score": 106.68,
-      "events_counted": 4,
-      "key": "theodore hutler iv|"
-    },
-    {
-      "rank": 32,
-      "name": "James  Bell",
-      "club": "seawanhaka corinthian yacht club",
-      "ranking_score": 104.77,
-      "events_counted": 4,
-      "key": "james bell|seawanhaka corinthian yacht club"
-    },
-    {
-      "rank": 33,
-      "name": "Hayden Spamer",
-      "club": "miami yacht club",
-      "ranking_score": 102.72,
-      "events_counted": 6,
-      "key": "hayden spamer|miami yacht club"
-    },
-    {
-      "rank": 34,
-      "name": "Cameron Bellina",
-      "club": "southern yacht club",
-      "ranking_score": 101.66,
-      "events_counted": 4,
-      "key": "cameron bellina|southern yacht club"
-    },
-    {
-      "rank": 35,
-      "name": "Drayke Glass",
-      "club": "shrewsbury sailing and yacht club",
-      "ranking_score": 101.18,
-      "events_counted": 5,
-      "key": "drayke glass|shrewsbury sailing and yacht club"
-    },
-    {
-      "rank": 36,
-      "name": "Benjamin Qualshie",
-      "club": "scyc",
-      "ranking_score": 101.16,
-      "events_counted": 5,
-      "key": "benjamin qualshie|scyc"
-    },
-    {
-      "rank": 37,
       "name": "Vincent Mulcahy",
       "club": "best coast sailing team",
-      "ranking_score": 100.69,
+      "ranking_score": 108.41,
       "events_counted": 5,
       "key": "vincent mulcahy|best coast sailing team"
     },
     {
-      "rank": 38,
-      "name": "George Wyatt Tyson",
+      "rank": 26,
+      "name": "Olympia McCulloch",
+      "club": "lakewood yacht club",
+      "ranking_score": 108.08,
+      "events_counted": 4,
+      "key": "olympia mcculloch|lakewood yacht club"
+    },
+    {
+      "rank": 27,
+      "name": "Charlie Long",
+      "club": "",
+      "ranking_score": 107.17,
+      "events_counted": 6,
+      "key": "charlie long|"
+    },
+    {
+      "rank": 28,
+      "name": "Tucker Gowens",
+      "club": "st petersburg yacht club",
+      "ranking_score": 106.08,
+      "events_counted": 3,
+      "key": "tucker gowens|st petersburg yacht club"
+    },
+    {
+      "rank": 29,
+      "name": "Alec Voss Del Vecchio",
+      "club": "coral reef yacht club",
+      "ranking_score": 104.63,
+      "events_counted": 3,
+      "key": "alec voss del vecchio|coral reef yacht club"
+    },
+    {
+      "rank": 30,
+      "name": "Marshall Rodriguez",
+      "club": "pensacola yacht club",
+      "ranking_score": 104.12,
+      "events_counted": 4,
+      "key": "marshall rodriguez|pensacola yacht club"
+    },
+    {
+      "rank": 31,
+      "name": "Benjamin Qualshie",
+      "club": "scyc",
+      "ranking_score": 101.16,
+      "events_counted": 4,
+      "key": "benjamin qualshie|scyc"
+    },
+    {
+      "rank": 32,
+      "name": "Archie Dove",
       "club": "annapolis yacht club",
-      "ranking_score": 100.45,
+      "ranking_score": 100.16,
       "events_counted": 4,
-      "key": "george wyatt tyson|annapolis yacht club"
+      "key": "archie dove|annapolis yacht club"
     },
     {
-      "rank": 39,
-      "name": "Will Kaiser",
-      "club": "san francisco yacht club",
-      "ranking_score": 100.23,
-      "events_counted": 4,
-      "key": "will kaiser|san francisco yacht club"
-    },
-    {
-      "rank": 40,
+      "rank": 33,
       "name": "Hayden Senne",
       "club": "hampton yacht club",
       "ranking_score": 99.83,
-      "events_counted": 4,
+      "events_counted": 6,
       "key": "hayden senne|hampton yacht club"
     },
     {
-      "rank": 41,
-      "name": "Brooks Crawford",
-      "club": "annapolis yacht club",
-      "ranking_score": 97.72,
-      "events_counted": 5,
-      "key": "brooks crawford|annapolis yacht club"
+      "rank": 34,
+      "name": "James  Bell",
+      "club": "seawanhaka corinthian yacht club",
+      "ranking_score": 97.61,
+      "events_counted": 3,
+      "key": "james bell|seawanhaka corinthian yacht club"
     },
     {
-      "rank": 42,
-      "name": "Frances Smith",
-      "club": "bhyc",
-      "ranking_score": 96.08,
-      "events_counted": 5,
-      "key": "frances smith|bhyc"
+      "rank": 35,
+      "name": "Jonah Watson",
+      "club": "",
+      "ranking_score": 96.52,
+      "events_counted": 4,
+      "key": "jonah watson|"
     },
     {
-      "rank": 43,
-      "name": "Rowan Michel",
-      "club": "southern yacht club",
-      "ranking_score": 95.82,
-      "events_counted": 5,
-      "key": "rowan michel|southern yacht club"
-    },
-    {
-      "rank": 44,
-      "name": "Nathan Pulido",
-      "club": "lauderdale yacht club",
-      "ranking_score": 95.43,
-      "events_counted": 5,
-      "key": "nathan pulido|lauderdale yacht club"
-    },
-    {
-      "rank": 45,
+      "rank": 36,
       "name": "Natalie Buchner",
       "club": "",
       "ranking_score": 94.51,
@@ -395,44 +321,116 @@
       "key": "natalie buchner|"
     },
     {
-      "rank": 46,
-      "name": "Myer Macpherson",
-      "club": "carolina yacht club sc",
-      "ranking_score": 94.4,
-      "events_counted": 4,
-      "key": "myer macpherson|carolina yacht club sc"
-    },
-    {
-      "rank": 47,
+      "rank": 37,
       "name": "Finn Munro",
       "club": "bellport bay yacht club",
       "ranking_score": 93.93,
-      "events_counted": 5,
+      "events_counted": 4,
       "key": "finn munro|bellport bay yacht club"
     },
     {
-      "rank": 48,
+      "rank": 38,
       "name": "Caleb Goldman",
       "club": "centerport yacht club",
       "ranking_score": 93.88,
-      "events_counted": 5,
+      "events_counted": 4,
       "key": "caleb goldman|centerport yacht club"
     },
     {
-      "rank": 49,
-      "name": "Vivienne Barrios",
-      "club": "st petersburg yacht club",
-      "ranking_score": 93.48,
-      "events_counted": 3,
-      "key": "vivienne barrios|st petersburg yacht club"
-    },
-    {
-      "rank": 50,
+      "rank": 39,
       "name": "Isla Chin",
       "club": "brant beach yacht club",
       "ranking_score": 93.42,
       "events_counted": 6,
       "key": "isla chin|brant beach yacht club"
+    },
+    {
+      "rank": 40,
+      "name": "Eloise Chadwick",
+      "club": "sccyc",
+      "ranking_score": 92.5,
+      "events_counted": 5,
+      "key": "eloise chadwick|sccyc"
+    },
+    {
+      "rank": 41,
+      "name": "Cameron Bellina",
+      "club": "southern yacht club",
+      "ranking_score": 92.32,
+      "events_counted": 3,
+      "key": "cameron bellina|southern yacht club"
+    },
+    {
+      "rank": 42,
+      "name": "Christian Freyre",
+      "club": "key biscayne yacht club",
+      "ranking_score": 91.67,
+      "events_counted": 2,
+      "key": "christian freyre|key biscayne yacht club"
+    },
+    {
+      "rank": 43,
+      "name": "Soleil  Sonner",
+      "club": "carolina yacht club sc",
+      "ranking_score": 91.51,
+      "events_counted": 6,
+      "key": "soleil sonner|carolina yacht club sc"
+    },
+    {
+      "rank": 44,
+      "name": "Thomas Alexopoulos",
+      "club": "ryc",
+      "ranking_score": 90.73,
+      "events_counted": 2,
+      "key": "thomas alexopoulos|ryc"
+    },
+    {
+      "rank": 45,
+      "name": "Robinson Fox",
+      "club": "falmouth yacht club",
+      "ranking_score": 89.65,
+      "events_counted": 3,
+      "key": "robinson fox|falmouth yacht club"
+    },
+    {
+      "rank": 46,
+      "name": "Christopher  Fulton",
+      "club": "coral reef yacht club",
+      "ranking_score": 87.76,
+      "events_counted": 3,
+      "key": "christopher fulton|coral reef yacht club"
+    },
+    {
+      "rank": 47,
+      "name": "Hayden Spamer",
+      "club": "miami yacht club",
+      "ranking_score": 87.2,
+      "events_counted": 4,
+      "key": "hayden spamer|miami yacht club"
+    },
+    {
+      "rank": 48,
+      "name": "Colton Rapalje",
+      "club": "hyannis yacht club",
+      "ranking_score": 86.72,
+      "events_counted": 7,
+      "key": "colton rapalje|hyannis yacht club"
+    },
+    {
+      "rank": 49,
+      "name": "Myer Macpherson",
+      "club": "carolina yacht club sc",
+      "ranking_score": 86.4,
+      "events_counted": 3,
+      "key": "myer macpherson|carolina yacht club sc"
+    },
+    {
+      "rank": 50,
+      "name": "Lachlan Curry",
+      "club": "mcyc",
+      "ranking_score": 85.76,
+      "events_counted": 5,
+      "key": "lachlan curry|mcyc"
     }
   ]
 }
