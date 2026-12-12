@@ -79,13 +79,13 @@ events:
   - id: midwinters
     name: "USODA Midwinter Championship"
     platform: clubspot
-    regatta_id: "0hfYJK17wk"
-    class_id: "Av4nDnjYFj"
-    date: "2025-11-28"
+    regatta_id: "KePgji9kmE"
+    class_id: "YyEA7gZvp6"
+    date: "2026-11-26"
     multiplier: 1.0
     usoda: true
     active: true
-    stq_status: false
+    stq_status: true
 
   - id: atlantic_coast_gold
     name: "USODA Atlantic Coast Championship Gold Fleet"
@@ -123,9 +123,9 @@ events:
   - id: mid_america
     name: "USODA Mid-America Championship"
     platform: clubspot
-    regatta_id: "Wz6ugGAASD"
-    class_id: "QeUkMLlLWQ"
-    date: "2025-11-08"
+    regatta_id: "Aord0AWpka"
+    class_id: "M3ufKTNzgn"
+    date: "2026-10-24"
     multiplier: 1.0
     usoda: true
     active: true
@@ -189,9 +189,9 @@ events:
   - id: southeast
     name: "USODA Southeast Championship"
     platform: clubspot
-    regatta_id: "7RTvUFkNHg"
-    class_id: "0a0mZ3fRla"
-    date: "2025-11-01"
+    regatta_id: "2mcNJIZ5xA"
+    class_id: "KAITIGEs76"
+    date: "2026-11-01"
     multiplier: 1.0
     usoda: true
     active: true
@@ -238,7 +238,7 @@ events:
     date: "2026-02-07"
     multiplier: 1.0
     usoda: true
-    active: true
+    active: false
     stq_status: false
 
   # add the remaining USODA regionals the same way:
@@ -256,5 +256,5 @@ events:
     date: "2025-12-27"
     multiplier: 1.1
     usoda: false
-    active: true
+    active: false
     stq_status: false
