@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T17:28:47.736720+00:00",
+  "generated_at": "2026-12-26T16:45:39.263263+00:00",
   "window_anchor": "2025-10-20",
-  "window_end": "2026-12-25",
+  "window_end": "2026-12-26",
   "method": {
     "formula": "((fleet_size - finish_position)/fleet_size)^P * 100 * sqrt(strength_size/REF) * multiplier",
     "fleet_size": "the fleet actually raced (Gold only for qualifying/finals events)",
